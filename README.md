@@ -7,6 +7,7 @@ Three small Python tools I built to practice core security concepts: hashing, ne
 | 1 | [`day1-password-hasher.ipynb`](day1-password-hasher.ipynb) | Hashes a string with SHA-256 | Why systems store hashes, not passwords |
 | 2 | [`day2-simple-scanner.ipynb`](day2-simple-scanner.ipynb) | Fast port and service scan with `python-nmap` (top 100 ports, version detection) | Asset discovery and attack surface |
 | 3 | [`day3_password-strength.ipynb`](day3_password-strength.ipynb) | Scores password length and character mix, checks a common-password list, and checks Have I Been Pwned | Credential risk and k-anonymity |
+| 4 | [`day4_update-software.ps1`](day4_update-software.ps1) | simple script that checks for available updates for windows
 
 ## Highlights
 - **Privacy-safe breach check.** The analyzer sends only the first 5 characters of the password's SHA-1 hash to the Have I Been Pwned API (k-anonymity), so the password never leaves the machine.
