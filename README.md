@@ -25,7 +25,3 @@ jupyter notebook
 - Export scan results to CSV for vulnerability tracking.
 - Add handling for timeouts and API errors instead of silently passing.
 
-## About me
-Elise Aleman. M.S. Cyber Defense student at Dakota State University. Background in Security Operations Center (SOC) analysis and IT support. [LinkedIn](https://www.linkedin.com/in/cyberelise)
-
-> Practice code for learning. Only scan systems you own or have written permission to test.
